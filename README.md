@@ -66,7 +66,7 @@ http://127.0.0.1:8081/
 
 Tinkercad is used to simulate the Arduino Uno and ultrasonic sensor circuit.
 
-**Simulation link:** [[Insert Tinkercad share link here](https://www.tinkercad.com/things/fnMEnDSowWG-smart-parking-monitoring-system)]
+**Simulation link:** https://www.tinkercad.com/things/fnMEnDSowWG-smart-parking-monitoring-system 
 
 ## 6. Acknowledgements and Credits
 
