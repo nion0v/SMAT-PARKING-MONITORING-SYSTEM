@@ -1,12 +1,12 @@
 # SMART PARKING MONITORING SYSTEM
 
-Arduino-based smart parking monitoring system using an ultrasonic sensor, Flask, SQLite, and a web dashboard.
+An Arduino-based smart parking monitoring system using an ultrasonic sensor, Flask, SQLite, and a web dashboard.
 
 ## 1. Project Overview
 
-This project monitors parking space availability using an ultrasonic sensor connected to an Arduino Uno. The detected distance is processed to determine whether a parking space is AVAILABLE or OCCUPIED.
+This project monitors parking space availability using an HC-SR04 ultrasonic sensor connected to an Arduino Uno. The measured distance determines whether a parking space is AVAILABLE or OCCUPIED.
 
-Data is transferred from the Tinkercad simulation to a Flask backend, stored in SQLite, and displayed on a web dashboard.
+Sensor data is transferred from the Tinkercad simulation through Tinkercad Serial Bridge to a Flask backend, stored in an SQLite database, and displayed on a web dashboard.
 
 ## 2. Technologies Used
 
@@ -20,16 +20,56 @@ Data is transferred from the Tinkercad simulation to a Flask backend, stored in 
 
 ## 3. Project Structure
 
-(To be completed)
+```text
+SMART-PARKING-MONITORING-SYSTEM/
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── templates/
+    └── index.html
+```
 
 ## 4. Installation and Usage
 
-(To be completed)
+### Requirements
+- Python 3
+- Google Chrome
+- Tinkercad account
+
+### Steps
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Create and activate a virtual environment.
+4. Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+5. Run the Flask application:
+
+```bash
+python app.py
+```
+
+6. Open the dashboard in your browser:
+
+```text
+http://127.0.0.1:8081/
+```
+
+7. To receive sensor data, run the Tinkercad simulation and configure Tinkercad Serial Bridge to connect to the local Flask server.
 
 ## 5. Tinkercad Simulation
 
-(To be completed)
+Tinkercad is used to simulate the Arduino Uno and ultrasonic sensor circuit.
 
-## 6. Acknowledgements
+**Simulation link:** [[Insert Tinkercad share link here](https://www.tinkercad.com/things/fnMEnDSowWG-smart-parking-monitoring-system)]
 
-(To be completed)
+## 6. Acknowledgements and Credits
+
+This project uses Tinkercad for circuit simulation and Tinkercad Serial Bridge for serial communication between the simulation and the Flask backend.
+
+Additional third-party resources and references will be acknowledged here.
