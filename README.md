@@ -70,6 +70,11 @@ Tinkercad is used to simulate the Arduino Uno and ultrasonic sensor circuit.
 
 ## 6. Acknowledgements and Credits
 
-This project uses Tinkercad for circuit simulation and Tinkercad Serial Bridge for serial communication between the simulation and the Flask backend.
+This project uses the following third-party tools and resources:
 
-Additional third-party resources and references will be acknowledged here.
+- **Tinkercad:** Used for Arduino circuit design and simulation. https://www.tinkercad.com/
+- **Tinkercad Serial Bridge:** Used to transfer serial data between the Tinkercad simulation and the local Flask backend. Developed by rs412. Source repository: https://github.com/rs412/tinkercad-serial-bridge
+
+All project-specific application code and dashboard implementation were developed as part of this project.
+
+
